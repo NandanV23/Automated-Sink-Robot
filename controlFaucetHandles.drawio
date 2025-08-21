@@ -1,0 +1,148 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="25.0.1">
+  <diagram id="ZuUpjVDA3ESND65X6JPZ" name="Page-1">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-2" target="l51kmY5EbdDFpvkj0mRQ-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-2" value="Start" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="60" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-4" target="l51kmY5EbdDFpvkj0mRQ-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-4" value="Hand is detected within defined range beneath faucet ultrasonic sensor" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="220" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-6" target="l51kmY5EbdDFpvkj0mRQ-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-6" value="Start timer for timer bar and faucet checking" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="750" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-11" target="l51kmY5EbdDFpvkj0mRQ-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-8" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="l51kmY5EbdDFpvkj0mRQ-7">
+          <mxGeometry x="0.05" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-11" target="l51kmY5EbdDFpvkj0mRQ-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-43" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="l51kmY5EbdDFpvkj0mRQ-40">
+          <mxGeometry x="0.037" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-11" value="Are hands still detected underneath faucet?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="850" width="190" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-17" target="l51kmY5EbdDFpvkj0mRQ-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-13" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="l51kmY5EbdDFpvkj0mRQ-12">
+          <mxGeometry x="-0.2" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-17" target="l51kmY5EbdDFpvkj0mRQ-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="675" y="1270" />
+              <mxPoint x="675" y="940" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-15" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="l51kmY5EbdDFpvkj0mRQ-14">
+          <mxGeometry x="-0.5548" y="-3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-17" target="l51kmY5EbdDFpvkj0mRQ-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-38" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="l51kmY5EbdDFpvkj0mRQ-16">
+          <mxGeometry x="-0.3333" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-17" value="Has it been more than two seconds since hands were seen?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1070" width="190" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-19" target="l51kmY5EbdDFpvkj0mRQ-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="30" y="1350" />
+              <mxPoint x="30" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-19" value="Keep polling for inputs from faucet ultrasonic sensor" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="85" y="1320" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-21" value="Draw timer bar respective to amount of time passed since faucet was turned on" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="470" y="910" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-17" target="l51kmY5EbdDFpvkj0mRQ-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-24" target="l51kmY5EbdDFpvkj0mRQ-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-24" value="Close tap handles&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="285" y="1140" width="80" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-25" value="End" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="515" y="1130" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-27" target="l51kmY5EbdDFpvkj0mRQ-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-27" value="Clear timer bar" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="395" y="1140" width="70" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-28" target="l51kmY5EbdDFpvkj0mRQ-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-28" value="Get the water of the temperature&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="320" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-29" target="l51kmY5EbdDFpvkj0mRQ-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-29" value="Call setMotorEncoderTicks to set encoder counts for each specific tap handle" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="420" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-30" target="l51kmY5EbdDFpvkj0mRQ-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-30" value="Call setMotorPower to set motor power for each individual tap" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="530" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-31" target="l51kmY5EbdDFpvkj0mRQ-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-31" value="Turn on each faucet handle to the predetermined motor encoder count" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="640" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-41" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-39" target="l51kmY5EbdDFpvkj0mRQ-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-39" value="Reset timer for faucet checking" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="294" y="910" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="l51kmY5EbdDFpvkj0mRQ-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.726;entryY=0.217;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="l51kmY5EbdDFpvkj0mRQ-21" target="l51kmY5EbdDFpvkj0mRQ-11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="889" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

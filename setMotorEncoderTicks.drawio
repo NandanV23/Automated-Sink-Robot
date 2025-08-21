@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="25.0.1">
+  <diagram id="13OEAmqJ6xpwLD2tXPyu" name="Page-1">
+    <mxGraphModel dx="1434" dy="784" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JPduO7zcNwd0Ubc4Kdbj-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="JPduO7zcNwd0Ubc4Kdbj-1" target="JPduO7zcNwd0Ubc4Kdbj-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JPduO7zcNwd0Ubc4Kdbj-1" value="Start" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="125" y="40" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="JPduO7zcNwd0Ubc4Kdbj-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="JPduO7zcNwd0Ubc4Kdbj-2" target="JPduO7zcNwd0Ubc4Kdbj-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JPduO7zcNwd0Ubc4Kdbj-2" value="Hands are detected within the defined range underneath faucet ultrasonic sensor" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="160" width="130" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="JPduO7zcNwd0Ubc4Kdbj-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="JPduO7zcNwd0Ubc4Kdbj-3" target="JPduO7zcNwd0Ubc4Kdbj-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JPduO7zcNwd0Ubc4Kdbj-3" value="Temperature of water is retrieved using getWaterTemperature function" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="290" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JPduO7zcNwd0Ubc4Kdbj-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="JPduO7zcNwd0Ubc4Kdbj-4" target="JPduO7zcNwd0Ubc4Kdbj-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JPduO7zcNwd0Ubc4Kdbj-4" value="Motor encoder ticks are set according to temperature of water; e.g. if cold then only cold handle will be turned on and vice versa" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="100" y="400" width="170" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="JPduO7zcNwd0Ubc4Kdbj-5" value="End" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="540" width="120" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
